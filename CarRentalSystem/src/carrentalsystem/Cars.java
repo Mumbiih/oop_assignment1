@@ -1,3 +1,5 @@
+package carrentalsystem;
+
 /**
  * Represents a typical Kenyan vehicle that's part of our local community lending platform.
  */

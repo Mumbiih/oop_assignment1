@@ -4,7 +4,8 @@ public class CarRental {
         LendAgency agency = new LendAgency();
 
         Cars motorcar1 = new Cars("Germanmachine", "Benz", 2020);
-        Cars motorcar2 = new Cars("Germanmachine", "Benz", 2019);
+        Cars motorcar2;
+        motorcar2 = new Cars("Germanmachine", "Benz", 2019);
         Customers Reen = new Customers("Reen Njiru", "G001");
 
         agency.addCar(motorcar1);
